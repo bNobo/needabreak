@@ -258,6 +258,9 @@
   <data name="inrs" xml:space="preserve">
     <value>INRS</value>
   </data>
+  <data name="support" xml:space="preserve">
+    <value>Support NEED A BREAK!</value>
+  </data>
   <data name="n_minutes" xml:space="preserve">
     <value>{0:%m} minutes</value>
   </data>

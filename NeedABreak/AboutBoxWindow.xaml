@@ -60,6 +60,10 @@
             <Hyperlink NavigateUri="mailto:benoit.rocco@gmail.com?subject=Contact&amp;body=Hi Benoit,"
                        RequestNavigate="Hyperlink_RequestNavigate">benoit.rocco@gmail.com</Hyperlink>
         </TextBlock>
+        <TextBlock Margin="0 300 0 0">
+            <Hyperlink NavigateUri="https://buymeacoffee.com/bnobo"
+                       RequestNavigate="Hyperlink_RequestNavigate"><utils:TextResource Name="support" /></Hyperlink>
+        </TextBlock>
         <TextBlock VerticalAlignment="Bottom"
                    HorizontalAlignment="Left"
                    Margin="10">

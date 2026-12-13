@@ -165,6 +165,9 @@
   <data name="inrs" xml:space="preserve">
     <value>INRS</value>
   </data>
+  <data name="support" xml:space="preserve">
+    <value>Soutenir NEED A BREAK !</value>
+  </data>
   <data name="Less_than_a_minute_before_locking" xml:space="preserve">
     <value>Moins d'une minute avant verrouillage</value>
   </data>
