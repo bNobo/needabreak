@@ -60,6 +60,20 @@ Every kind of contribution is welcome, it includes, but is not limited to:
 - Test to find issues
 - Add new functionalities
 
+### Support this project
+
+Not a developer? You can also support this project by buying me a coffee!
+
+NEED A BREAK! is a free and open-source project, created to solve a simple everyday problem and shared in the hope that it might help others too.
+
+If you find it useful and would like to support its development, every coffee is appreciated!
+
+[☕ Buy me a coffee](https://buymeacoffee.com/bnobo)
+
+**Donations are entirely optional.** NEED A BREAK! will always remain free and open source.
+
+Thank you for your support!
+
 ## Locate log file and user settings
 
 The log file of the application can be found under `%TEMP%\NeedABreak Logs` folder. 
